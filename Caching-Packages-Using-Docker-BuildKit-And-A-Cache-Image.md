@@ -1,6 +1,3 @@
-Caching Packages Using Docker BuildKit And A Cache Image
-========================================================
-
 Introduction
 ------------
 
